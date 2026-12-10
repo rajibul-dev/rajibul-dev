@@ -2,7 +2,7 @@
 
 I'm a software developer who enjoys building useful software and understanding how things work. I'm particularly interested in backend development.
 
-## Tech Stack
+## ⚙️ Tech Stack
 
 **Languages:** JavaScript, TypeScript, C#, SQL
 
@@ -20,9 +20,9 @@ I'm a software developer who enjoys building useful software and understanding h
 - Cloud infrastructure, DevOps, Linux, deployment, CI/CD, infrastructure as code, and distributed systems.
 - Game development with C#/.NET, Godot, and Unity.
 
-## 🎮 Beyond Software
+## 🎨 Beyond Software
 
-I enjoy singing, exploring music, learning Japanese, and experimenting with creative pursuits like game development and 3D creation.
+I enjoy singing, music, learning Japanese, and learning game development and 3D creation as hobbies.
 
 Software developer by profession, creator by curiosity.
 
