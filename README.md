@@ -1,4 +1,4 @@
-# Hi, I'm Rajibul Islam 👋
+# Hi, I'm Rajibul
 
 I'm a software developer who enjoys building useful software and understanding how things work. I'm particularly interested in backend development.
 
